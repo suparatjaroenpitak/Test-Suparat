@@ -1,0 +1,19 @@
+<header class="text-center mb-8  bg-green-400">
+    <h1 class="text-3xl font-bold text-gray-800">IT-02-1</h1>
+</header>
+<div class="min-h-screen flex items-center justify-center bg-gray-100">
+    <div class="bg-white p-8 rounded-lg shadow-lg w-full max-w-md">
+
+        <form [formGroup]="form" class="space-y-6">
+            <app-input label="User" formControlName="username" type="text" [control]="form.get('username')"></app-input>
+            <app-input label="Password" formControlName="password" type="password" [control]="form.get('password')"></app-input>
+
+            <button type="submit" (click)="Login()" class="w-full bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded disabled:bg-gray-400 transition">
+        ลงชื่อเข้าใช้งาน
+      </button>
+            <div class="text-center">
+                <a routerLink="/register" class="text-blue-500 hover:text-blue-700 font-semibold">สมัครสมาชิก</a>
+            </div>
+        </form>
+    </div>
+</div>
